@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech ITs | Infrastructure Experts</title>
+    
+    <style>
+        :root {
+            --brand-red: #e63946;
+            --brand-red-hover: #b91c1c;
+            --bg-dark: #121212;
+            --white: #ffffff;
+            --text-muted: #636e72;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* --- Header --- */
+        #top-header {
+            background-color: var(--bg-dark);
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap; /* Allows menu to wrap on small phones */
+        }
+
+        .site-logo {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: var(--brand-red);
+            text-decoration: none;
+        }
+
+        .main-menu {
+            display: flex;
+            list-style: none;
+            gap: 15px; /* Tighter gap for mobile */
+            align-items: center;
+        }
+
+        .main-menu a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .nav-cta {
+            background-color: var(--brand-red);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.8rem !important;
+        }
+
+        /* --- Hero --- */
+        .hero-banner {
+            height: 50vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('image1.jpg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-banner h1 { font-size: 2.5rem; font-weight: 800; }
+
+        /* --- Expertise --- */
+        .expertise-wrapper { padding: 60px 5%; max-width: 1200px; margin: 0 auto; }
+        
+        .section-header { text-align: center; margin-bottom: 40px; }
+        .red-line { width: 50px; height: 4px; background: var(--brand-red); margin: 10px auto; }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .service-item {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .service-item:hover { border-color: var(--brand-red); transform: translateY(-5px); }
+
+        /* --- WhatsApp --- */
+        .contact-bar { background: var(--bg-dark); padding: 50px 5%; text-align: center; color: white; }
+        
+        .whatsapp-link {
+            display: inline-block;
+            margin-top: 20px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+        }
+
+        #main-footer { background: #000; color: #777; padding: 20px; text-align: center; font-size: 0.8rem; }
+
+        /* FIXED RESPONSIVE DESIGN */
+        @media (max-width: 600px) {
+            .container-nav { justify-content: center; gap: 10px; }
+            .hero-banner h1 { font-size: 1.8rem; }
+            .main-menu { gap: 10px; }
+            .main-menu a { font-size: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="top-header">
+        <nav class="container-nav">
+            <a href="#" class="site-logo">Tech ITs</a>
+            <ul class="main-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="nav-cta">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero-banner" id="home">
+        <h1>Uganda Coders: The Digital Era</h1>
+    </section>
+
+    <main class="expertise-wrapper" id="expertise">
+        <div class="section-header">
+            <h2>Our Core Experts</h2>
+            <div class="red-line"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-item">
+                <h3>Network Architecture</h3>
+                <p>Deploying resilient, high-speed connectivity solutions for enterprise-level operations.</p>
+            </div>
+            <div class="service-item">
+                <h3>Cloud Virtualization</h3>
+                <p>Modernizing legacy systems through secure AWS and Azure infrastructure migration.</p>
+            </div>
+            <div class="service-item">
+                <h3>Cyber Defense</h3>
+                <p>Protecting mission-critical data with advanced threat detection and secure protocols.</p>
+            </div>
+        </div>
+    </main>
+
+    <section class="contact-bar" id="contact">
+        <h2>Start Your Technical Consultation</h2>
+        <p>Get in touch with Shacks & Fkpro directly today.</p>
+        <a href="https://wa.me/628385965995" class="whatsapp-link" target="_blank">WhatsApp Us</a>
+    </section>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 Tech ITs. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
